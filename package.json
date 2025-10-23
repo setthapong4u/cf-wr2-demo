@@ -1,0 +1,15 @@
+{
+  "name": "worker-secure",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "deploy": "wrangler deploy",
+    "dev": "wrangler dev --local",
+    "upload:flags": "wrangler r2 object put flags-private/TH.svg --file ./TH.svg --remote && wrangler r2 object put flags-private/US.svg --file ./US.svg --remote",
+    "list:flags": "wrangler r2 object list flags-private --remote"
+  },
+  "devDependencies": {
+    "wrangler": "^4.42.2"
+  }
+}

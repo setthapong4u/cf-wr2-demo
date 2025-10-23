@@ -1,0 +1,14 @@
+node_modules/
+npm-debug.log*
+pnpm-lock.yaml
+yarn.lock
+
+.wrangler/state/
+.wrangler/tmp/
+.wrangler/cache/
+
+dist/
+build/
+.wrangler/
+
+note

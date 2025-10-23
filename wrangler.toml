@@ -1,0 +1,13 @@
+account_id = "<id>"
+name = "worker-demo"
+main = "src/index.js"
+compatibility_date = "2025-10-01"
+
+r2_buckets = [
+  { binding = "FLAGS", bucket_name = "flags-private" }
+]
+
+routes = [
+  { pattern = "tunnel2.setth.info/secure*", zone_name = "setth.info" },
+   { pattern = "tunnel2.setth.info/*", zone_name = "setth.info" }
+]
